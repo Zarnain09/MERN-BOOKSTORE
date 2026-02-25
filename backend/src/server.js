@@ -7,7 +7,7 @@ import bookRoutes from "./routes/bookRoutes.js";
 import cors from "cors";
 dotenv.config()
 const app = express();
-const PORT = process.env.port || 3001
+const PORT = process.env.port || 3000
 app.use(cors({
     origin:"http://localhost:5173"
 }))
